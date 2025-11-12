@@ -26,7 +26,7 @@ public class CaptchaController {
     private List<Integer> orderList;
 
     // Вложенный класс хранящий в себе координаты части картинки
-    private class ImageCoordinates {
+    private static class ImageCoordinates {
         private final double x;
         private final double y;
 
